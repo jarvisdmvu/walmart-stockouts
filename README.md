@@ -29,15 +29,9 @@ Across the 10 Walmart stores in this dataset (3,049 products, 2011 to 2016):
 
 **[Walmart_Restock_Planner.xlsx](Walmart_Restock_Planner.xlsx)** lists the priority products with their normal daily demand, safety stock and reorder point. Change the lead time or service level and every reorder point updates. Type in today's stock and the sheet says **Order now** when it's time to reorder. A second tab compares the stores.
 
-## How I used each tool
+## Method & details
 
-- **SQL:** to break the results down by store, state, department and product, and rank the worst cases.
-- **R:** to work through 59 million daily sales records, find the stockout pattern, and forecast demand.
-- **Excel:** to turn the results into a planner a manager could use day to day.
-
----
-
-## For analysts: how it works
+**Tools.** R to work through 59 million daily sales records, find the stockout pattern and forecast demand; SQL to break the results down by store, state, department and product; Excel for the restock planner.
 
 **Finding likely stockouts.** The data has sales, not inventory, so I looked for the pattern an empty shelf leaves. A gap counts only if all of these are true:
 
