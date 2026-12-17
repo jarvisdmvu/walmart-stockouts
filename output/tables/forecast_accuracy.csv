@@ -1,0 +1,3 @@
+method,WAPE,WAPE_pct
+Seasonal naive (same day last week),0.54435206540811,54.4
+ETS with weekly pattern,0.455785852349281,45.6
